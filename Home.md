@@ -1,4 +1,3 @@
-Welcome to the vdr-plugin-skinelchihd wiki!
 skinElchi HD Plugin
 
 # Beschreibung
@@ -24,20 +23,18 @@ Zusätzlich müssen noch die Dateien im themes Unterverzeichnis in das VDr theme
 SkinElchi bietet die Möglichkeit, Kanallogos und Bilder zu EPG-Infomationen anzuzeigen. Der Pfad zu den Logos und Bildern wird SkinElchi über Kommandozeilen-Parametern mitgeteilt:
  
 >-l <LogoPath>,  --logopath=<LogoPath>
->	Pfad zu SVG-Kanallogos 	Default ist <ResourceDir>/plugins/skinelchihd/logos
+>
+>	Pfad zu SVG-Kanallogos	Default ist <ResourceDir>/plugins/skinelchihd/logos
+>
 >-e <ImageDir>, --epgimages=<ImageDir>
->	Pfad zu EPG-Bildern
->	Default ist <CacheDir>/plugins/skinelchihd/epgimages
+>
+>	Pfad zu EPG-Bildern	Default ist <CacheDir>/plugins/skinelchihd/epgimages
 
 # Screenshots
 Einige Screenshot mit dem Theme "Moose":
-img:
-![alt text](/path/to/img.jpg "Title")
 
-link: 
-This is an [example link](http://example.com/).
 
 [![Channel Display](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/xs_channel.jpg "Channel Display")](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/channel.jpg)
-[![Replay Display](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/xs_replay.jpg "Replay Display")](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/replay.jpg)
 [![Event Display](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/xs_event.jpg "Event Display")](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/event.jpg)
 [![Recording Display](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/xs_recording.jpg "Recording Display")](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/recording.jpg)
+[![Replay Display](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/xs_replay.jpg "Replay Display")](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/replay.jpg)
