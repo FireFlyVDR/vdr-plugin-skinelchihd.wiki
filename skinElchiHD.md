@@ -31,3 +31,13 @@ SkinElchi bietet die Möglichkeit, Kanallogos und Bilder zu EPG-Infomationen anz
 
 # Screenshots
 Einige Screenshot mit dem Theme "Moose":
+img:
+![alt text](/path/to/img.jpg "Title")
+
+link: 
+This is an [example link](http://example.com/).
+
+[![Channel Display](/images/xs_channel.jpg "Channel Display")](/images/channel.jpg)
+[![Replay Display](/images/xs_replay.jpg "Replay Display")](/images/replay.jpg)
+[![Event Display](/images/xs_event.jpg "Event Display")](/images/event.jpg)
+[![Recording Display](/images/xs_recording.jpg "Recording Display")](/images/recording.jpg)
