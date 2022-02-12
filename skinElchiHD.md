@@ -37,7 +37,7 @@ img:
 link: 
 This is an [example link](http://example.com/).
 
-[![Channel Display](/images/xs_channel.jpg "Channel Display")](/images/channel.jpg)
-[![Replay Display](/images/xs_replay.jpg "Replay Display")](/images/replay.jpg)
-[![Event Display](/images/xs_event.jpg "Event Display")](/images/event.jpg)
-[![Recording Display](/images/xs_recording.jpg "Recording Display")](/images/recording.jpg)
+[![Channel Display](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/xs_channel.jpg "Channel Display")](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/channel.jpg)
+[![Replay Display](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/xs_replay.jpg "Replay Display")](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/replay.jpg)
+[![Event Display](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/xs_event.jpg "Event Display")](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/event.jpg)
+[![Recording Display](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/xs_recording.jpg "Recording Display")](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/recording.jpg)
