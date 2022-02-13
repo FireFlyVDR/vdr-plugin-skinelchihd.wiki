@@ -24,6 +24,7 @@ SkinElchiHD offers the possibility to display channel logos and images in the EP
 
     -e <EPGImageDir>, --epgimages=<ImageDir>  path to EPG images   
                                               default: '<CacheDir>/plugins/skinelchi/epgimages'
+    
     -l <LogoPath>,  --logopath=<LogoPath>     path to channel logos (SVG or PNG format)   
                                               default: '<ResourceDir>/plugins/skinelchi/logos'
 
