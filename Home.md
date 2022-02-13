@@ -1,12 +1,12 @@
 # VDR skinElchi HD Plugin
 
-### Beschreibung
-Das Elchi HD Skin ist die Weiterentwicklung des skinElchi-Plguins um dem VDR ein frischeres Design zu geben und die Möglichkeiten neuerer VDR-Versionen auszunutzen. U.a. unterstützt der Skin jetzt TrueColor und SVG-Kanal-Logos und ist Multithreading-fähig für Hintergrundtasks wie Scrolling oder Einlesen der EPG-Bilder.
+### Description
+The Elchi HD Skin is the advancement of the skinElchi Plugin to give VDR a fresher design and use the possibilities of newer VDR versions. Among other things, the skin now supports TrueColor and SVG channel logos and is multithreaded for background tasks such as scrolling or reading the EPG images.
 
-Highlights sind neben dem 3D-Look das sanfte Scrollen von überlangen Textzeilen, sowie die automatisch wechselnden EPG-Bilder in der Programmvorschau und in den Aufnahme-Infos.
+Highlights are besides the 3D look the smooth scrolling of overlong text lines, as well as the automatically changing EPG images in the program preview and in the recording info.
 
-### Installation und Aufruf
-Die Installation erfolgt wie bei jedem VDR-Plugin üblich:
+### Installation and execution
+The installation is done as usual with any VDR plugin:
 
     cd <VDR>/PLUGINS/src
     tar xf vdr-skinelchihd-<version>.tar.bz2`
@@ -14,23 +14,22 @@ Die Installation erfolgt wie bei jedem VDR-Plugin üblich:
     cd ../..
     make plugins
 
-Anschließend noch die Datei 50-skinelchihd.conf ind das args-Directory des VDR kopieren (normal /etc/vdr/conf.d)
-und die Parameter darin nach Bedarf anpassen.
+Then copy the file 50-skinelchihd.conf into the args directory of the VDR (normally /etc/vdr/conf.d)
+and adjust the parameters in it as needed.
 
-Zusätzlich müssen noch die Dateien im themes Unterverzeichnis in das VDr theme Verzeichnis (<configdir>/themes) kopiert werden
- 
+Additionally you have to copy the files in the themes subdirectory into the VDR theme directory (<configdir>/themes)
 
-### Kommandozeilen-Parameter
-SkinElchi bietet die Möglichkeit, Kanallogos und Bilder zu EPG-Infomationen anzuzeigen. Der Pfad zu den Logos und Bildern wird SkinElchi über Kommandozeilen-Parametern mitgeteilt:
- 
-    -l <LogoPath>,  --logopath=<LogoPath>
-           Pfad zu SVG-Kanallogos	Default ist <ResourceDir>/plugins/skinelchihd/logos
-    
-    -e <ImageDir>, --epgimages=<ImageDir>
-           Pfad zu EPG-Bildern	Default ist <CacheDir>/plugins/skinelchihd/epgimages
+### Command line parameters
+SkinElchiHD offers the possibility to display channel logos and images in the EPG information. The path to the logos and images is given to SkinElchiHD via command line parameters:
+
+    -e <EPGImageDir>, --epgimages=<ImageDir>  path to EPG images   
+                                              default: '<CacheDir>/plugins/skinelchi/epgimages'
+    -l <LogoPath>,  --logopath=<LogoPath>     path to channel logos (SVG or PNG format)   
+                                              default: '<ResourceDir>/plugins/skinelchi/logos'
+
 
 ### Screenshots
-Einige Screenshot mit dem Theme "Moose":
+Some Screenshot with the standard theme "Moose":
 
 [![Channel Display](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/xs_channel.jpg "Channel Display")](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/channel.jpg)
 [![Event Display](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/xs_event.jpg "Event Display")](/FireFlyVDR/vdr-plugin-skinelchihd/wiki//images/event.jpg)
