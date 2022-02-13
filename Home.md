@@ -22,11 +22,11 @@ Additionally you have to copy the files in the themes subdirectory into the VDR 
 ### Command line parameters
 SkinElchiHD offers the possibility to display channel logos and images in the EPG information. The path to the logos and images is given to SkinElchiHD via command line parameters:
 
-    -e <EPGImageDir>, --epgimages=<ImageDir>  path to EPG images   
-                                              default: '<CacheDir>/plugins/skinelchi/epgimages'
-    
-    -l <LogoPath>,  --logopath=<LogoPath>     path to channel logos (SVG or PNG format)   
-                                              default: '<ResourceDir>/plugins/skinelchi/logos'
+    -e <EPGImageDir>, --epgimages=<ImageDir>  path to EPG images
+                                              default: <CacheDir>/plugins/skinelchi/epgimages
+        
+    -l <LogoPath>,  --logopath=<LogoPath>     path to channel logos (SVG or PNG format)
+                                              default: <ResourceDir>/plugins/skinelchi/logos
 
 
 ### Screenshots
