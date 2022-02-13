@@ -1,7 +1,7 @@
 # VDR skinElchi HD Plugin
 
 ### Description
-The Elchi HD Skin is the advancement of the skinElchi Plugin to give VDR a fresher design and use the possibilities of newer VDR versions. Among other things, the skin now supports TrueColor and SVG channel logos and is multithreaded for background tasks such as scrolling or reading the EPG images.
+This plugin for Klaus Schmidinger's Video Disc Recorder VDR adds the "Elchi HD" skin. It is based on the Elchi skin with major refactoring to give VDR a fresher design and make use of newer VDR features. Among other things, the skin now supports TrueColor and SVG channel logos and is multi-threaded for background tasks such as scrolling or reading the EPG images.
 
 Highlights are besides the 3D look the smooth scrolling of overlong text lines, as well as the automatically changing EPG images in the program preview and in the recording info.
 
