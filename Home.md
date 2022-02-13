@@ -5,6 +5,21 @@ This plugin for Klaus Schmidinger's Video Disc Recorder VDR adds the "Elchi HD" 
 
 Highlights are besides the 3D look the smooth scrolling of overlong text lines, as well as the automatically changing EPG images in the program preview and in the recording info.
 
+### Requirements
+- VDR  2.4.3+
+- GraphicsMagick++ (PNG channel logos) or ImageMagick++ 7.x (SVG and PNG channel logos)
+
+
+### Features
+- True Color Support
+- shaded surface look
+- SD, HD and UHD Support (OSD, Channel Logos, Video stream info)
+- SVG channel logo support (True Color, scaled to required OSD resolution)
+- EPG image support (True Color) for EPG and recordings
+- displays type of recording in Recordings Menu (HD, UHD)
+- multithreaded scrolling and image loading
+- if VDR is recording a REC symbols is displayed highlighted in red and white the channel display and replay display
+- if VDR is cutting or moving recordings a scissor symbols is highlighted in the channel display and replay display
 ### Installation and execution
 The installation is done as usual with any VDR plugin:
 
